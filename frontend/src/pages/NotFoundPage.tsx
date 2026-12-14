@@ -1,12 +1,17 @@
 import { Link } from 'react-router-dom'
+import { useLanguage } from '../contexts/LanguageContext'
+import LanguageSwitcher from '../components/LanguageSwitcher'
 
 function NotFoundPage() {
+  const { t } = useLanguage()
+
   return (
     <main className="not-found-page">
-      <p className="eyebrow">Erreur 404</p>
-      <h1>Page introuvable</h1>
+      <LanguageSwitcher />
+      <p className="eyebrow">{t('Erreur 404')}</p>
+      <h1>{t('Page introuvable')}</h1>
       <Link className="button button-orange" to="/">
-        Retour à l’accueil
+        {t('Retour à l’accueil')}
       </Link>
     </main>
   )

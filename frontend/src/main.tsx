@@ -3,6 +3,9 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import './index.css'
 import './App.css'
+import './styles/catalog.css'
+import './styles/storefront-theme.css'
+import './styles/admin-theme.css'
 import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(

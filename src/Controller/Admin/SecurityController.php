@@ -24,6 +24,7 @@ class SecurityController extends AbstractController
 
         $response = $this->render('home/index.html.twig', [
             'login_csrf_token' => $csrfTokenManager->getToken('authenticate')->getValue(),
+            'order_csrf_token' => $csrfTokenManager->getToken('customer_order')->getValue(),
             'last_username' => $lastUsername,
             'login_error' => null !== $error,
         ]);
@@ -34,9 +35,11 @@ class SecurityController extends AbstractController
     }
 
     #[Route(path: '/register', name: 'app_register', methods: ['GET'])]
-    public function register(): Response
+    public function register(CsrfTokenManagerInterface $csrfTokenManager): Response
     {
-        $response = $this->render('home/index.html.twig');
+        $response = $this->render('home/index.html.twig', [
+            'order_csrf_token' => $csrfTokenManager->getToken('customer_order')->getValue(),
+        ]);
         $response->setPrivate();
         $response->headers->addCacheControlDirective('no-store');
 
