@@ -1,0 +1,234 @@
+.storefront-theme {
+  min-height: 100vh;
+  background: #fff;
+  color: #12203a;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.storefront-theme[data-theme='dark'] {
+  --navy: #e7edf7;
+  --muted: #aab6c8;
+  background: #101722;
+  color: #e7edf7;
+  color-scheme: dark;
+}
+
+.storefront-theme[data-theme='dark'] .site-header {
+  background: #151f2e;
+}
+
+.storefront-theme[data-theme='dark'] .main-nav a,
+.storefront-theme[data-theme='dark'] .icon-button {
+  color: #e7edf7 !important;
+}
+
+.storefront-theme[data-theme='dark'] .categories-section,
+.storefront-theme[data-theme='dark'] .services-section,
+.storefront-theme[data-theme='dark'] .testimonials-section,
+.storefront-theme[data-theme='dark'] .about-section,
+.storefront-theme[data-theme='dark'] .storefront-main {
+  background: #101722;
+}
+
+.storefront-theme[data-theme='dark'] .service-detail-main {
+  background: #101722;
+}
+
+.storefront-theme[data-theme='dark'] .section-heading h2,
+.storefront-theme[data-theme='dark'] .services-intro h2,
+.storefront-theme[data-theme='dark'] .about-copy h2,
+.storefront-theme[data-theme='dark'] .about-pillar h3,
+.storefront-theme[data-theme='dark'] .about-values-heading h3,
+.storefront-theme[data-theme='dark'] .about-value-card h4,
+.storefront-theme[data-theme='dark'] .storefront-title,
+.storefront-theme[data-theme='dark'] .storefront-detail-copy h1,
+.storefront-theme[data-theme='dark'] .storefront-detail-price,
+.storefront-theme[data-theme='dark'] .storefront-detail-description h2,
+.storefront-theme[data-theme='dark'] .service-card h3 {
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .service-details-link {
+  color: #d3dbea;
+}
+
+.storefront-theme[data-theme='dark'] .service-details-link:hover {
+  color: #ff955d;
+}
+
+.storefront-theme[data-theme='dark'] .services-intro > p:not(.eyebrow),
+.storefront-theme[data-theme='dark'] .service-card p,
+.storefront-theme[data-theme='dark'] .about-copy > p:not(.eyebrow),
+.storefront-theme[data-theme='dark'] .about-pillar p,
+.storefront-theme[data-theme='dark'] .about-value-card p,
+.storefront-theme[data-theme='dark'] .storefront-title > p,
+.storefront-theme[data-theme='dark'] .storefront-detail-back a,
+.storefront-theme[data-theme='dark'] .storefront-detail-description p,
+.storefront-theme[data-theme='dark'] .loading-message,
+.storefront-theme[data-theme='dark'] .pagination-summary,
+.storefront-theme[data-theme='dark'] .pagination-ellipsis {
+  color: #aab6c8;
+}
+
+.storefront-theme[data-theme='dark'] .service-card,
+.storefront-theme[data-theme='dark'] .testimonial-card,
+.storefront-theme[data-theme='dark'] .about-pillar,
+.storefront-theme[data-theme='dark'] .about-value-card {
+  border-color: #2a3749;
+  background: #151f2e;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-card {
+  box-shadow: none;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-empty-state {
+  border-color: #354359;
+  background: #151f2e;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-empty-state h3,
+.storefront-theme[data-theme='dark'] .testimonial-submission-success h3 {
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-empty-state p,
+.storefront-theme[data-theme='dark'] .testimonial-submission-success p {
+  color: #aab6c8;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-modal {
+  border-color: #354359;
+  background: #151f2e;
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-modal-header h2,
+.storefront-theme[data-theme='dark'] .testimonial-form > label {
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-form-intro,
+.storefront-theme[data-theme='dark'] .testimonial-form > label > span,
+.storefront-theme[data-theme='dark'] .testimonial-form > .testimonial-consent {
+  color: #aab6c8;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-form input[type='text'],
+.storefront-theme[data-theme='dark'] .testimonial-form textarea {
+  border-color: #354359;
+  background: #101722;
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-modal-close {
+  border-color: #354359;
+  background: #1b2737;
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .about-copy > .about-lead {
+  color: #d3dbea;
+}
+
+.storefront-theme[data-theme='dark'] .about-value-card > span {
+  background: #3a2a27;
+}
+
+.storefront-theme[data-theme='dark'] .testimonial-card > p,
+.storefront-theme[data-theme='dark'] .testimonial-card footer {
+  color: #d3dbea;
+}
+
+.storefront-theme[data-theme='dark'] .products-section,
+.storefront-theme[data-theme='dark'] .trainings-section {
+  background: #151f2e;
+}
+
+.storefront-theme[data-theme='dark'] .product-card,
+.storefront-theme[data-theme='dark'] .training-card {
+  border-color: #2a3749;
+  background: #1b2737;
+}
+
+.storefront-theme[data-theme='dark'] .product-info h3,
+.storefront-theme[data-theme='dark'] .training-info h3,
+.storefront-theme[data-theme='dark'] .product-prices {
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .storefront-detail-back a:hover {
+  color: var(--orange);
+}
+
+.storefront-theme[data-theme='dark'] .storefront-product-detail {
+  border-color: #2a3749;
+  background: #151f2e;
+}
+
+.storefront-theme[data-theme='dark'] .storefront-add-success {
+  border-color: #28583b;
+  background: #183128;
+  color: #8ce0a7;
+}
+
+.storefront-theme[data-theme='dark'] .storefront-detail-description {
+  border-color: #2a3749;
+}
+
+.storefront-theme[data-theme='dark'] .storefront-pagination button {
+  border-color: #354359;
+  background: #1b2737;
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .storefront-pagination button:hover:not(:disabled),
+.storefront-theme[data-theme='dark'] .storefront-pagination button.current {
+  border-color: #ed5b12;
+  background: #ed5b12;
+  color: #fff;
+}
+
+.storefront-theme-toggle {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid #dfe4eb;
+  border-radius: 5px;
+  background: transparent;
+  color: #263650;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.storefront-theme-toggle > span:first-child {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.storefront-theme-toggle:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+.storefront-theme[data-theme='dark'] .storefront-theme-toggle {
+  border-color: #40506a;
+  color: #e7edf7;
+}
+
+@media (max-width: 640px) {
+  .storefront-theme-toggle {
+    min-width: 36px;
+    padding: 0 8px;
+  }
+
+  .storefront-theme-toggle-label {
+    display: none;
+  }
+}

@@ -1,0 +1,51 @@
+.language-switcher {
+  display: inline-flex;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border: 1px solid #d5dbe4;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.language-switcher button {
+  min-width: 34px;
+  padding: 6px 8px;
+  border: 0;
+  background: transparent;
+  color: #172033;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.language-switcher button[aria-pressed='true'] {
+  background: var(--orange);
+  color: #fff;
+}
+
+.storefront-theme[data-theme='dark'] .language-switcher {
+  border-color: #354359;
+  background: #1b2737;
+}
+
+.storefront-theme[data-theme='dark'] .language-switcher button {
+  color: #e7edf7;
+}
+
+.storefront-theme[data-theme='dark'] .language-switcher button[aria-pressed='true'] {
+  color: #fff;
+}
+
+.auth-language-switcher {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+  .language-switcher button {
+    min-width: 30px;
+    padding: 5px 6px;
+  }
+}
